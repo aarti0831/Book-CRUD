@@ -1,0 +1,19 @@
+
+body {
+    background-color: #f1f5f9;
+}
+
+#bookForm {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#bookContainer {
+    margin-top: 20px;
+}
+
+.list-group-item {
+    border-radius: 8px;
+    background-color: #ffffff;
+}
